@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robot Genie – Master AI. Shape the Future.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+
+  <div id="cursor-glow"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="6" fill="rgba(79,163,255,0.15)"/>
+        <path d="M9 8h10M14 8v3M9 11h10a2 2 0 012 2v4a2 2 0 01-2 2H9a2 2 0 01-2-2v-4a2 2 0 012-2zM11 17v3M17 17v3" stroke="#4fa3ff" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11.5" cy="14" r="1" fill="#4fa3ff"/>
+        <circle cx="16.5" cy="14" r="1" fill="#4fa3ff"/>
+      </svg>
+      Robot Genie
+    </a>
+    <ul class="nav-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#placements">Placements</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <button class="btn-counsel" id="navCta">Book Counselling</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Accepting Applications: Winter Cohort
+      </div>
+      <h1 class="hero-h1">
+        <span class="line1">Master AI.</span><br />
+        <span class="line2">Shape the</span><br />
+        <span class="line3">Future.</span>
+      </h1>
+      <p class="hero-p">Join the world's most elite AI engineering program. Built by industry leaders. Designed for ambitious professionals ready to build real-world products.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" id="heroCta">
+          Book Free Demo <span>→</span>
+        </button>
+        <button class="btn-secondary">
+          <span class="play-icon">
+            <svg width="10" height="12" viewBox="0 0 10 12" fill="white"><path d="M1 1l8 5-8 5V1z"/></svg>
+          </span>
+          Watch Intro
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">84 LPA</div>
+          <div class="stat-label">Highest Salary</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">5000+</div>
+          <div class="stat-label">Students Trained</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-robot">
+      <svg class="robot-svg" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="100" y="40" width="100" height="80" rx="18" fill="#1a2035" stroke="#2a3550" stroke-width="2"/>
+        <rect x="112" y="56" width="76" height="28" rx="8" fill="#0f1525"/>
+        <rect x="118" y="60" width="64" height="20" rx="5" fill="#0a1020"/>
+        <circle cx="138" cy="70" r="6" fill="#1e3a5f"/>
+        <circle cx="162" cy="70" r="6" fill="#1e3a5f"/>
+        <circle cx="138" cy="70" r="3" fill="#4fa3ff" opacity="0.9"/>
+        <circle cx="162" cy="70" r="3" fill="#4fa3ff" opacity="0.9"/>
+        <circle cx="138" cy="70" r="10" fill="#4fa3ff" opacity="0.08"/>
+        <circle cx="162" cy="70" r="10" fill="#4fa3ff" opacity="0.08"/>
+        <rect x="135" y="120" width="30" height="20" rx="4" fill="#151e30"/>
+        <rect x="75" y="140" width="150" height="120" rx="18" fill="#1a2035" stroke="#2a3550" stroke-width="2"/>
+        <rect x="96" y="158" width="108" height="60" rx="8" fill="#0f1525"/>
+        <rect x="104" y="166" width="40" height="36" rx="5" fill="#0a1020"/>
+        <rect x="152" y="166" width="40" height="36" rx="5" fill="#0a1020"/>
+        <circle cx="124" cy="184" r="5" fill="#3b82f6" opacity="0.7"/>
+        <circle cx="172" cy="184" r="5" fill="#3b82f6" opacity="0.7"/>
+        <rect x="30" y="148" width="42" height="100" rx="16" fill="#1a2035" stroke="#2a3550" stroke-width="2" transform="rotate(-8 30 148)"/>
+        <rect x="228" y="148" width="42" height="100" rx="16" fill="#1a2035" stroke="#2a3550" stroke-width="2" transform="rotate(8 228 148)"/>
+        <ellipse cx="48" cy="258" rx="20" ry="16" fill="#151e30" stroke="#2a3550" stroke-width="1.5"/>
+        <ellipse cx="252" cy="258" rx="20" ry="16" fill="#151e30" stroke="#2a3550" stroke-width="1.5"/>
+        <rect x="105" y="260" width="40" height="90" rx="12" fill="#1a2035" stroke="#2a3550" stroke-width="2"/>
+        <rect x="155" y="260" width="40" height="90" rx="12" fill="#1a2035" stroke="#2a3550" stroke-width="2"/>
+        <rect x="98" y="338" width="54" height="20" rx="8" fill="#151e30"/>
+        <rect x="148" y="338" width="54" height="20" rx="8" fill="#151e30"/>
+      </svg>
+    </div>
+
+    <div class="placement-card">
+      <div class="p-icon">🎓</div>
+      <div>
+        <div class="p-tag">✦ PLACED AT GOOGLE</div>
+        <div class="p-company">Robot Genie</div>
+        <div class="p-text">"transformed my career..."</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="section-center reveal">
+      <h2 class="section-title">Why Robot Genie</h2>
+      <p class="section-sub">We don't just teach theory. We build practitioners ready to tackle enterprise-scale AI challenges from day one.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3>Industry-Vetted Curriculum</h3>
+        <p>Syllabus designed by AI researchers from top tech companies to guarantee relevance.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.1s">
+        <div class="feature-icon">🏆</div>
+        <h3>Project-Based Learning</h3>
+        <p>Build a portfolio of real-world AI applications, from LLMs to computer vision.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.2s">
+        <div class="feature-icon">🎯</div>
+        <h3>1-on-1 Mentorship</h3>
+        <p>Get personalized guidance from senior AI engineers to accelerate your learning.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.3s">
+        <div class="feature-icon">🌐</div>
+        <h3>Global Hiring Network</h3>
+        <p>Exclusive access to hiring partners actively seeking specialized AI talent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <div class="section-center reveal">
+      <h2 class="section-title">Master the Curriculum of Tomorrow</h2>
+      <p class="section-sub">Our intensive courses are designed with leading AI researchers and hiring managers to make you enterprise-ready.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card reveal">
+        <div class="card-badges">
+          <span class="badge-level">Beginner</span>
+          <span class="badge-tag popular">Most Popular</span>
+        </div>
+        <h3>AI Foundations Bootcamp</h3>
+        <p>Master the basics of machine learning, neural networks, and Python. Perfect for beginners entering the AI space.</p>
+        <div class="course-meta">
+          <span>⏱ 8 Weeks</span>
+          <span>📚 12 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+      <div class="course-card reveal" style="transition-delay:0.1s">
+        <div class="card-badges">
+          <span class="badge-level">Intermediate</span>
+        </div>
+        <h3>Machine Learning Engineering</h3>
+        <p>Learn to build, train, and deploy production-grade ML models. Hands-on experience with TensorFlow and PyTorch.</p>
+        <div class="course-meta">
+          <span>⏱ 16 Weeks</span>
+          <span>📚 24 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+      <div class="course-card featured reveal" style="transition-delay:0.2s">
+        <div class="card-badges">
+          <span class="badge-level">Advanced</span>
+          <span class="badge-tag trending">Trending</span>
+        </div>
+        <h3>Generative AI Mastery</h3>
+        <p>Dive deep into LLMs, diffusion models, and prompt engineering. Build applications powered by the latest AI tech.</p>
+        <div class="course-meta">
+          <span>⏱ 12 Weeks</span>
+          <span>📚 18 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+      <div class="course-card reveal">
+        <div class="card-badges">
+          <span class="badge-level">Intermediate</span>
+        </div>
+        <h3>Data Science AI Specialization</h3>
+        <p>Advanced analytics, feature engineering, and model deployment for enterprise data science roles.</p>
+        <div class="course-meta">
+          <span>⏱ 14 Weeks</span>
+          <span>📚 20 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+      <div class="course-card reveal" style="transition-delay:0.1s">
+        <div class="card-badges">
+          <span class="badge-level">Advanced</span>
+        </div>
+        <h3>NLP & Computer Vision</h3>
+        <p>Specialize in natural language processing and visual AI systems. Build production-ready multimodal models.</p>
+        <div class="course-meta">
+          <span>⏱ 16 Weeks</span>
+          <span>📚 22 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+      <div class="course-card reveal" style="transition-delay:0.2s">
+        <div class="card-badges">
+          <span class="badge-level">All Levels</span>
+        </div>
+        <h3>AI Product Management</h3>
+        <p>Lead AI product teams with confidence. Learn to scope, prioritize, and ship AI features at scale.</p>
+        <div class="course-meta">
+          <span>⏱ 10 Weeks</span>
+          <span>📚 16 Modules</span>
+        </div>
+        <button class="btn-explore">Explore Course <span>→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-center reveal">
+      <h2 class="section-title">Don't Just Take Our Word For It</h2>
+      <p class="section-sub">Hear directly from alumni who transformed their careers and are now shaping the future of AI at top tech companies.</p>
+    </div>
+    <div class="testimonials-grid reveal">
+      <div class="testimonial-card">
+        <div class="testi-img-placeholder t1">
+          <svg width="50" height="50" viewBox="0 0 50 50"><circle cx="25" cy="18" r="10" fill="rgba(255,255,255,0.3)"/><ellipse cx="25" cy="42" rx="18" ry="10" fill="rgba(255,255,255,0.2)"/></svg>
+        </div>
+        <div class="testi-overlay"></div>
+        <div class="play-btn">
+          <svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M1 1l10 6-10 6V1z"/></svg>
+        </div>
+        <div class="testi-text">
+          <p class="testi-quote">"Robot Genie's curriculum is the only one I trust to train my engineering team on Generative AI."</p>
+          <div class="testi-name">James Wilson</div>
+          <div class="testi-role">Machine Learning Lead</div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testi-img-placeholder t2">
+          <svg width="50" height="50" viewBox="0 0 50 50"><circle cx="25" cy="18" r="10" fill="rgba(255,255,255,0.3)"/><ellipse cx="25" cy="42" rx="18" ry="10" fill="rgba(255,255,255,0.2)"/></svg>
+        </div>
+        <div class="testi-overlay"></div>
+        <div class="play-btn">
+          <svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M1 1l10 6-10 6V1z"/></svg>
+        </div>
+        <div class="testi-text">
+          <p class="testi-quote">"Understanding the technical constraints of AI has made me a much stronger product leader."</p>
+          <div class="testi-name">Elena Rodriguez</div>
+          <div class="testi-role">Product Manager, AI</div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testi-img-placeholder t3">
+          <svg width="50" height="50" viewBox="0 0 50 50"><circle cx="25" cy="18" r="10" fill="rgba(255,255,255,0.3)"/><ellipse cx="25" cy="42" rx="18" ry="10" fill="rgba(255,255,255,0.2)"/></svg>
+        </div>
+        <div class="testi-overlay"></div>
+        <div class="play-btn">
+          <svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M1 1l10 6-10 6V1z"/></svg>
+        </div>
+        <div class="testi-text">
+          <p class="testi-quote">"The practical projects at Robot Genie completely transformed my approach to building NLP models."</p>
+          <div class="testi-name">Sarah Jenkins</div>
+          <div class="testi-role">AI Engineer, TechCorp</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls reveal">
+      <button class="ctrl-btn">←</button>
+      <button class="ctrl-btn">→</button>
+    </div>
+  </section>
+
+  <!-- PLACEMENTS -->
+  <section id="placements">
+    <div class="reveal">
+      <h2 class="section-title">Careers That Define The Industry</h2>
+      <p class="section-sub" style="margin:12px auto 0">Our alumni are building the next generation of AI products at the world's leading technology companies.</p>
+    </div>
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <div class="stat-icon">🏢</div>
+        <div class="big-num">94%</div>
+        <div class="stat-desc">Placement Rate</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📈</div>
+        <div class="big-num">120%</div>
+        <div class="stat-desc">Avg. Salary Hike</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🎓</div>
+        <div class="big-num">50k+</div>
+        <div class="stat-desc">Alumni Network</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌍</div>
+        <div class="big-num">800+</div>
+        <div class="stat-desc">Hiring Companies</div>
+      </div>
+    </div>
+    <div class="hiring-label reveal">
+      <span>📍</span> HIRING PARTNERS ACROSS INDIA &amp; GLOBAL HUBS
+    </div>
+    <div class="partners-row reveal">
+      <span class="partner-logo">Google</span>
+      <span class="partner-logo">Microsoft</span>
+      <span class="partner-logo">Amazon</span>
+      <span class="partner-logo">OpenAI</span>
+      <span class="partner-logo">Meta</span>
+      <span class="partner-logo">NVIDIA</span>
+      <span class="partner-logo">Anthropic</span>
+    </div>
+  </section>
+
+  <!-- EXCELLENCE -->
+  <section id="excellence">
+    <div class="section-center reveal">
+      <h2 class="section-title">Recognized for Excellence</h2>
+      <p class="section-sub">Our curriculum and training methodologies are certified by global standards and recognized by leading tech institutions.</p>
+    </div>
+    <div class="awards-grid reveal">
+      <div class="award-card"><div class="award-bg">🏆</div><div class="award-label">Best AI EdTech Startup 2025</div></div>
+      <div class="award-card"><div class="award-bg">📜</div><div class="award-label">ISO 9001:2015 Certified</div></div>
+      <div class="award-card"><div class="award-bg">🥇</div><div class="award-label">Top 10 Data Science Bootcamps</div></div>
+      <div class="award-card"><div class="award-bg">⭐</div><div class="award-label">Excellence in Innovation Award</div></div>
+      <div class="award-card"><div class="award-bg">📰</div><div class="award-label">Featured in WIRED Magazine</div></div>
+      <div class="award-card"><div class="award-bg">🌐</div><div class="award-label">Global AI Education Partner</div></div>
+    </div>
+  </section>
+
+  <!-- CTA / FORM -->
+  <section id="cta">
+    <div class="cta-inner">
+      <div class="cta-left reveal">
+        <h2>Ready to Accelerate Your Career?</h2>
+        <p>Join the next cohort of AI leaders. Book a free 1-on-1 counseling session with our academic advisors to find the perfect track for your goals.</p>
+        <ul class="cta-steps">
+          <li><span class="step-num">1</span> Discuss your career trajectory and expectations.</li>
+          <li><span class="step-num">2</span> Get a roadmap customized to your technical background.</li>
+          <li><span class="step-num">3</span> Learn about placement guarantees and financing options.</li>
+        </ul>
+      </div>
+      <div class="cta-form reveal" style="transition-delay:0.2s">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 98765 43210" />
+        </div>
+        <div class="form-group">
+          <label>Program of Interest</label>
+          <select>
+            <option value="" disabled selected>Select a program</option>
+            <option>AI Foundations Bootcamp</option>
+            <option>Machine Learning Engineering</option>
+            <option>Generative AI Mastery</option>
+            <option>Data Science AI Specialization</option>
+            <option>NLP &amp; Computer Vision</option>
+            <option>AI Product Management</option>
+          </select>
+        </div>
+        <button class="btn-submit">Request Call-Back</button>
+        <div class="form-secure">🔒 Your information is 100% secure and confidential.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-center reveal">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub">Everything you need to know about the program, curriculum, and placement support.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal" data-faq>
+        <div class="faq-q">Do I need prior coding experience to join?<span class="faq-icon">+</span></div>
+        <div class="faq-a">No prior experience is required for our AI Foundations Bootcamp. For advanced courses, basic Python knowledge is recommended. Our counselors will guide you to the right track.</div>
+      </div>
+      <div class="faq-item reveal" data-faq>
+        <div class="faq-q">How does the placement guarantee work?<span class="faq-icon">+</span></div>
+        <div class="faq-a">We guarantee placement assistance for all graduates. If you don't get placed within 6 months of completing the program, we offer a full tuition refund based on our placement guarantee terms.</div>
+      </div>
+      <div class="faq-item reveal" data-faq>
+        <div class="faq-q">Can I attend classes while working full-time?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Absolutely! Our programs are designed with working professionals in mind. Live sessions are held on evenings and weekends, and all content is available for replay anytime.</div>
+      </div>
+      <div class="faq-item reveal" data-faq>
+        <div class="faq-q">What financing options are available?<span class="faq-icon">+</span></div>
+        <div class="faq-a">We offer EMI plans starting from ₹5,000/month, income share agreements (ISA), and early-bird discounts. Our counselors will help you find the best financial plan.</div>
+      </div>
+      <div class="faq-item reveal" data-faq>
+        <div class="faq-q">How is Robot Genie different from other AI courses?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Our curriculum is co-designed with hiring managers from FAANG companies, ensuring you learn exactly what the industry needs. Combine that with 1-on-1 mentorship and a 94% placement rate, and there's no comparison.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="6" fill="rgba(79,163,255,0.15)"/>
+        <path d="M9 8h10M14 8v3M9 11h10a2 2 0 012 2v4a2 2 0 01-2 2H9a2 2 0 01-2-2v-4a2 2 0 012-2zM11 17v3M17 17v3" stroke="#4fa3ff" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11.5" cy="14" r="1" fill="#4fa3ff"/>
+        <circle cx="16.5" cy="14" r="1" fill="#4fa3ff"/>
+      </svg>
+      Robot Genie
+    </div>
+    <ul class="footer-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#placements">Placements</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#cta">Book Counselling</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 Robot Genie. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
